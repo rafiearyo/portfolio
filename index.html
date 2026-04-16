@@ -3,10 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rafie Aryo Setiawan | Professional Portfolio</title>
+<title>Rafie Aryo Setiawan | Portfolio</title>
 
-<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
 
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        primary: '#78350f'
+      }
+    }
+  }
+}
+</script>
 
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
@@ -18,45 +29,52 @@ body { font-family: 'Plus Jakarta Sans', sans-serif; }
 
 <!-- NAV -->
 <nav class="bg-white shadow sticky top-0 z-50">
-<div class="max-w-6xl mx-auto px-4 py-4 flex justify-between">
+<div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
 <b class="text-lg">Rafie Aryo Setiawan</b>
-<div class="space-x-4 text-sm hidden md:block">
-<a href="#about">About</a>
-<a href="#value">Value</a>
-<a href="#achievement">Achievements</a>
-<a href="#experience">Experience</a>
-<a href="#certifications">Certifications</a>
-<a href="#skills">Skills</a>
-<a href="#tools">Tools</a>
-<a href="#contact">Contact</a>
+<div class="space-x-4 text-sm hidden md:block font-medium">
+<a href="#about" class="hover:text-amber-700">About</a>
+<a href="#value" class="hover:text-amber-700">Value</a>
+<a href="#achievement" class="hover:text-amber-700">Achievements</a>
+<a href="#experience" class="hover:text-amber-700">Experience</a>
+<a href="#certifications" class="hover:text-amber-700">Certifications</a>
+<a href="#skills" class="hover:text-amber-700">Skills</a>
+<a href="#tools" class="hover:text-amber-700">Tools</a>
+<a href="#contact" class="hover:text-amber-700">Contact</a>
 </div>
 </div>
 </nav>
 
 <!-- HERO -->
-<section id="about" class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-2 gap-10 items-center">
+<section id="about" class="max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-10 items-center">
 
 <div>
-<h1 class="text-4xl font-bold mb-4">Professional Portfolio</h1>
+<h1 class="text-4xl font-extrabold mb-4 leading-tight">
+Portfolio – Rafie Aryo Setiawan
+</h1>
 
 <p class="mb-4">
-A professional with <b>2+ years of experience</b> in Talent Acquisition, Recruitment, and Digital Marketing.
+A results-driven professional with <b>2+ years of combined experience</b> in Talent Acquisition, Recruitment, and Digital Marketing.
 </p>
 
 <p class="mb-4">
-Experienced in high-volume hiring (70+ candidates/day), consistently achieving 3–5 successful hires per month, and driving engagement growth up to 30%.
+Experienced in managing high-volume hiring pipelines (70+ candidates/day), consistently delivering <b>3–5 successful hires per month</b>, while also driving measurable marketing impact with up to <b>30% engagement growth</b>.
 </p>
 
 <p class="mb-4 font-semibold text-amber-800">
-Delivering measurable hiring impact and scalable talent solutions.
+Focused on delivering scalable hiring strategies, strong employer branding, and measurable business impact.
 </p>
 
-<div class="flex gap-3 flex-wrap mb-4">
-<span class="bg-amber-100 px-3 py-1 rounded">📍 Jakarta, Indonesia</span>
-<span class="bg-gray-200 px-3 py-1 rounded">🎓 Bachelor of Management</span>
-<span class="bg-gray-200 px-3 py-1 rounded">🚀 HR x Marketing Hybrid</span>
-<span class="bg-green-100 px-3 py-1 rounded text-green-800">✔ Certified & Trained</span>
+<div class="flex gap-3 flex-wrap mb-6">
+<span class="bg-amber-100 px-3 py-1 rounded text-sm">📍 Jakarta, Indonesia</span>
+<span class="bg-gray-200 px-3 py-1 rounded text-sm">🎓 Bachelor of Management</span>
+<span class="bg-gray-200 px-3 py-1 rounded text-sm">🚀 HR x Marketing Hybrid</span>
+<span class="bg-green-100 px-3 py-1 rounded text-green-800 text-sm">✔ Certified & Trained</span>
 </div>
+
+<p class="text-sm text-gray-500">
+Open to internship and full-time opportunities in Talent Acquisition, HR, Business, and Growth roles.
+</p>
+
 </div>
 
 <div class="text-center">
@@ -67,127 +85,123 @@ class="w-60 h-60 object-cover object-center rounded-full mx-auto shadow-2xl bord
 </section>
 
 <!-- VALUE -->
-<section id="value" class="max-w-6xl mx-auto px-4 py-6">
+<section id="value" class="max-w-6xl mx-auto px-4 py-10">
 <h2 class="text-2xl font-bold mb-6">What I Bring</h2>
 
-<div class="grid md:grid-cols-3 gap-4 text-sm">
+<div class="grid md:grid-cols-3 gap-5 text-sm">
 
-<div class="bg-white p-4 rounded shadow">
+<div class="bg-white p-5 rounded-xl shadow hover:shadow-lg transition">
 <b>⚡ High Performance Recruiter</b>
-<p>Capable of handling high-volume candidate pipelines while maintaining quality.</p>
+<p>Experienced in handling high-volume recruitment pipelines while maintaining candidate quality and efficiency.</p>
 </div>
 
-<div class="bg-white p-4 rounded shadow">
-<b>🎯 Result-Oriented</b>
-<p>Consistently achieving hiring targets (3–5 successful hires per month).</p>
+<div class="bg-white p-5 rounded-xl shadow hover:shadow-lg transition">
+<b>🎯 Result-Oriented Execution</b>
+<p>Consistently achieving hiring targets (3–5 successful hires/month) aligned with business needs.</p>
 </div>
 
-<div class="bg-white p-4 rounded shadow">
-<b>🚀 Hybrid Skillset</b>
-<p>A combination of HR expertise, marketing capabilities, and system awareness.</p>
+<div class="bg-white p-5 rounded-xl shadow hover:shadow-lg transition">
+<b>🚀 Hybrid Business Mindset</b>
+<p>Combining HR, marketing, and analytical thinking to deliver both hiring and growth impact.</p>
 </div>
 
 </div>
 </section>
 
 <!-- ACHIEVEMENTS -->
-<section id="achievement" class="max-w-6xl mx-auto px-4 py-6 grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+<section id="achievement" class="max-w-6xl mx-auto px-4 py-10 grid grid-cols-2 md:grid-cols-4 gap-5 text-center">
 
-<div class="bg-white p-4 rounded shadow">
+<div class="bg-white p-5 rounded-xl shadow hover:shadow-lg transition">
 <h3 class="text-2xl font-bold text-amber-700">70+</h3>
-<p>Candidates / Day</p>
+<p class="text-sm">Candidates / Day</p>
 </div>
 
-<div class="bg-white p-4 rounded shadow">
+<div class="bg-white p-5 rounded-xl shadow hover:shadow-lg transition">
 <h3 class="text-2xl font-bold text-amber-700">3–5</h3>
-<p>Successful Hires / Month</p>
+<p class="text-sm">Successful Hires / Month</p>
 </div>
 
-<div class="bg-white p-4 rounded shadow">
+<div class="bg-white p-5 rounded-xl shadow hover:shadow-lg transition">
 <h3 class="text-2xl font-bold text-amber-700">30%</h3>
-<p>Engagement Growth</p>
+<p class="text-sm">Engagement Growth</p>
 </div>
 
-<div class="bg-white p-4 rounded shadow">
+<div class="bg-white p-5 rounded-xl shadow hover:shadow-lg transition">
 <h3 class="text-2xl font-bold text-amber-700">20%</h3>
-<p>Lead Growth</p>
+<p class="text-sm">Lead Growth</p>
 </div>
 
 </section>
 
 <!-- EXPERIENCE -->
-<section id="experience" class="max-w-6xl mx-auto px-4 py-10">
-<h2 class="text-2xl font-bold mb-6">Professional Experience</h2>
+<section id="experience" class="max-w-6xl mx-auto px-4 py-12">
+<h2 class="text-2xl font-bold mb-8">Professional Experience</h2>
 
-<div class="bg-white p-6 rounded shadow mb-6">
+<div class="bg-white p-6 rounded-xl shadow mb-6">
 <h3 class="font-bold">IT Talent Acquisition Specialist – HashMicro (Feb 2025 – Feb 2026)</h3>
 <ul class="list-disc ml-5 text-sm mt-3 space-y-2">
-<li>Handled end-to-end recruitment processes from sourcing to offering stage</li>
-<li>Consistently achieved 3–5 successful hires per month based on company needs</li>
-<li>Recruited for multiple IT roles including Backend (Node.js, Django), ERP Developer, QA, and AI Engineer</li>
-<li>Sourced candidates via LinkedIn Recruiter, Jobstreet, Glints, Kalibrr, and internal databases</li>
-<li>Conducted CV screening and HR interviews to assess candidate qualifications and cultural fit</li>
-<li>Managed candidate pipeline using Applicant Tracking System (ATS)</li>
-<li>Coordinated interviews using Zoom, WhatsApp, Email, and Google Calendar</li>
-<li>Supported online assessments and candidate monitoring</li>
-<li>Prepared recruitment reports using Google Sheets and Microsoft Excel</li>
-<li>Maintained professional communication and supported employer branding initiatives</li>
+<li>Managed full-cycle recruitment from sourcing to offering stage</li>
+<li>Consistently achieved 3–5 successful hires/month aligned with business demands</li>
+<li>Handled IT roles including Backend (Node.js, Django), ERP Developer, QA, AI Engineer</li>
+<li>Sourced candidates via LinkedIn Recruiter, Jobstreet, Glints, Kalibrr</li>
+<li>Managed ATS pipeline, scheduling, and candidate tracking</li>
+<li>Prepared recruitment reports using Google Sheets & Excel</li>
+<li>Maintained strong candidate experience & employer branding</li>
 </ul>
 </div>
 
-<div class="bg-white p-6 rounded shadow mb-6">
+<div class="bg-white p-6 rounded-xl shadow mb-6">
 <h3 class="font-bold">Social Media Marketing – Warmindoneos (Sept 2024 – Nov 2024)</h3>
 <ul class="list-disc ml-5 text-sm mt-3 space-y-2">
-<li>Managed Instagram account @warmindoneos</li>
-<li>Created and published engaging content (Posts, Reels, Stories)</li>
-<li>Developed compelling copywriting for captions</li>
-<li>Handled customer interactions through direct messages</li>
-<li>Monitored content performance and engagement metrics</li>
-<li>Maintained consistent brand identity across digital platforms</li>
+<li>Managed Instagram content (Posts, Reels, Stories)</li>
+<li>Handled customer engagement through DMs</li>
+<li>Maintained brand consistency and monitored analytics</li>
 </ul>
 </div>
 
-<div class="bg-white p-6 rounded shadow">
+<div class="bg-white p-6 rounded-xl shadow">
 <h3 class="font-bold">Social Media Marketing Specialist – Neos Corner (May 2022 – Nov 2024)</h3>
 <ul class="list-disc ml-5 text-sm mt-3 space-y-2">
-<li>Managed social media account @neoscorner.jakarta</li>
-<li>Developed content strategies to increase engagement and brand awareness</li>
-<li>Handled company events from planning to post-event evaluation</li>
-<li>Served as photographer and videographer for marketing purposes</li>
-<li>Edited photos and videos for promotional content</li>
-<li>Developed marketing plans with management alignment</li>
-<li>Conducted performance analysis and monitored social media trends</li>
-<li>Performed market research to identify new opportunities</li>
-<li>Successfully increased engagement by 30% and lead generation by 20%</li>
+<li>Managed @neoscorner.jakarta social media presence</li>
+<li>Executed content strategy & event campaigns</li>
+<li>Photographer & videographer for brand campaigns</li>
+<li>Increased engagement by 30% & lead generation by 20%</li>
 </ul>
 </div>
 
 </section>
 
 <!-- CERTIFICATIONS -->
-<section id="certifications" class="max-w-6xl mx-auto px-4 py-10">
-<h2 class="text-2xl font-bold mb-6">Certifications & Training</h2>
+<section id="certifications" class="max-w-6xl mx-auto px-4 py-12">
+<h2 class="text-2xl font-bold mb-8">Certifications & Training</h2>
 
 <div class="grid md:grid-cols-2 gap-6">
 
-<div class="bg-white p-6 rounded shadow">
+<div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
 <h3 class="font-bold">Product & Project Management for Entry Level – Dibimbing.id</h3>
 <p class="text-sm mt-2 text-gray-600">
-A training program focused on fundamental concepts of product and project management, including workflow, stakeholder management, and execution strategies in professional environments.
+A structured training program covering core product and project management fundamentals, including workflow design, stakeholder management, and execution strategies in professional environments.
 </p>
 </div>
 
-<div class="bg-white p-6 rounded shadow">
+<div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
 <h3 class="font-bold">Data Classification & Summarization using IBM Granite – Hacktiv8 x IBM</h3>
 <p class="text-sm mt-2 text-gray-600">
-An AI-focused training program covering the use of IBM Granite models for data classification and summarization, providing foundational knowledge of data processing and AI application in modern workflows.
+An AI-focused certification program covering IBM Granite models for data classification and summarization, strengthening foundational understanding of AI-driven workflows.
 </p>
 </div>
 
-<div class="bg-white p-6 rounded shadow md:col-span-2">
+<div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition md:col-span-2">
 <h3 class="font-bold">HRIS System Implementation – HashMicro ERP x Binus University</h3>
 <p class="text-sm mt-2 text-gray-600">
-Training on HRIS system implementation using ERP software, enhancing technical understanding in employee data management, payroll systems, and integrated HR operations.
+Hands-on training in HRIS system implementation using ERP software, covering payroll systems, employee data management, and integrated HR operations.
+</p>
+</div>
+
+<div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition md:col-span-2">
+<h3 class="font-bold">Internship Certificate – IT Talent Acquisition (HashMicro ERP Software)</h3>
+<p class="text-sm mt-2 text-gray-600">
+Official certification awarded for outstanding performance as a Recruitment Intern (Feb 2025 – Feb 2026), recognizing hands-on experience in end-to-end IT recruitment, stakeholder collaboration, and high-volume hiring execution within a professional ERP software company environment.
 </p>
 </div>
 
@@ -203,26 +217,26 @@ View Verified Certifications →
 </section>
 
 <!-- SKILLS -->
-<section id="skills" class="max-w-6xl mx-auto px-4 py-10">
+<section id="skills" class="max-w-6xl mx-auto px-4 py-12">
 <h2 class="text-2xl font-bold mb-6">Core Skills</h2>
 
 <div class="grid md:grid-cols-2 gap-6">
 
-<div class="bg-white p-5 rounded shadow">
+<div class="bg-white p-5 rounded-xl shadow">
 <ul class="space-y-2 text-sm">
-<li>Talent Acquisition</li>
-<li>Interview & Screening</li>
-<li>Recruitment Analytics</li>
-<li>Stakeholder Management</li>
+<li>Talent Acquisition & Recruitment Strategy</li>
+<li>Interviewing & Candidate Assessment</li>
+<li>Recruitment Analytics & Reporting</li>
+<li>Stakeholder & Hiring Manager Collaboration</li>
 </ul>
 </div>
 
-<div class="bg-white p-5 rounded shadow">
+<div class="bg-white p-5 rounded-xl shadow">
 <ul class="space-y-2 text-sm">
 <li>Social Media Marketing</li>
-<li>Content Creation</li>
+<li>Content Creation & Copywriting</li>
 <li>Photography & Videography</li>
-<li>Market Research</li>
+<li>Market Research & Trend Analysis</li>
 </ul>
 </div>
 
@@ -230,33 +244,29 @@ View Verified Certifications →
 </section>
 
 <!-- TOOLS -->
-<section id="tools" class="max-w-6xl mx-auto px-4 py-10">
+<section id="tools" class="max-w-6xl mx-auto px-4 py-12">
 <h2 class="text-2xl font-bold mb-6">Tools & Platforms</h2>
 
-<div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center text-sm">
 
-<div class="bg-white p-3 rounded shadow">LinkedIn Recruiter</div>
-<div class="bg-white p-3 rounded shadow">Jobstreet</div>
-<div class="bg-white p-3 rounded shadow">Glints</div>
-<div class="bg-white p-3 rounded shadow">Kalibrr</div>
-<div class="bg-white p-3 rounded shadow">Applicant Tracking System (ATS)</div>
-
-<div class="bg-white p-3 rounded shadow">Zoom</div>
-<div class="bg-white p-3 rounded shadow">Google Meet</div>
-<div class="bg-white p-3 rounded shadow">WhatsApp</div>
-
-<div class="bg-white p-3 rounded shadow">Google Sheets</div>
-<div class="bg-white p-3 rounded shadow">Microsoft Excel</div>
-
-<div class="bg-white p-3 rounded shadow">Canva</div>
-<div class="bg-white p-3 rounded shadow">CapCut</div>
-<div class="bg-white p-3 rounded shadow">Instagram Analytics</div>
+<div class="bg-white p-3 rounded-xl shadow">LinkedIn Recruiter</div>
+<div class="bg-white p-3 rounded-xl shadow">Jobstreet</div>
+<div class="bg-white p-3 rounded-xl shadow">Glints</div>
+<div class="bg-white p-3 rounded-xl shadow">Kalibrr</div>
+<div class="bg-white p-3 rounded-xl shadow">ATS</div>
+<div class="bg-white p-3 rounded-xl shadow">Zoom</div>
+<div class="bg-white p-3 rounded-xl shadow">Google Meet</div>
+<div class="bg-white p-3 rounded-xl shadow">WhatsApp</div>
+<div class="bg-white p-3 rounded-xl shadow">Google Sheets</div>
+<div class="bg-white p-3 rounded-xl shadow">Excel</div>
+<div class="bg-white p-3 rounded-xl shadow">Canva</div>
+<div class="bg-white p-3 rounded-xl shadow">CapCut</div>
 
 </div>
 </section>
 
 <!-- CONTACT -->
-<section id="contact" class="text-center py-10">
+<section id="contact" class="text-center py-12">
 <h2 class="text-2xl font-bold mb-4">Contact</h2>
 
 <p>📞 081808106548</p>
